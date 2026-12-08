@@ -1,0 +1,36 @@
+VSOLUTIONS CUSTOMER SERVICE RECORD
+
+Record ID: VS-DEMO-002
+Date Received: 18 November 2026
+
+Customer Name: Demo Customer Two
+Email: demo.customer.two@example.com
+Phone Number: +91 90000 00002
+Service Location: Nanjundapuram, Coimbatore 
+
+Product/Service: Split AC repair
+Complaint Category: Water leakage
+
+Complaint Description:
+The customer reported water leaking from the indoor AC unit
+onto the showroom floor.
+
+Action Taken:
+A technician inspected the unit and cleared a blocked drain line.
+The technician tested the unit after the repair.
+The customer confirmed that the leakage had stopped.
+
+Resolution Provided:
+The blocked drain line was cleared and the leakage was resolved.
+
+Current Status:
+Resolved.
+
+Escalation Required:
+No.
+
+Supporting Document Available:
+No.
+
+Additional Notes:
+No further visit is currently requested.

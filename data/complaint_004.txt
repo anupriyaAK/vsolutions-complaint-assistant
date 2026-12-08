@@ -1,0 +1,37 @@
+VSOLUTIONS CUSTOMER SERVICE RECORD
+
+Record ID: VS-DEMO-004
+Date Received: 22 November 2026
+
+Customer Name: Demo Customer Four
+Email: demo.customer.four@example.com
+Phone Number: +91 90000 00004
+Service Location: Nanjundapuram, Coimbatore
+
+Product/Service: Split AC repair
+Complaint Category: Repeated breakdown
+
+Complaint Description:
+The customer reports that the split AC has stopped working
+three times in the last month, even after repair visits.
+The customer is unhappy and asks for a permanent solution.
+
+Action Taken:
+Two repair visits were completed earlier. The service
+coordinator has reviewed the visit history.
+
+Resolution Provided:
+No permanent resolution has been provided yet.
+
+Current Status:
+Escalated. The case has been sent to the service manager.
+
+Escalation Required:
+Yes. The case needs review by the service manager.
+
+Supporting Document Available:
+Yes. Previous service reports are available.
+
+Additional Notes:
+No replacement has been approved.
+No compensation or refund has been approved.

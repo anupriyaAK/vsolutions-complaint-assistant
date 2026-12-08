@@ -1,0 +1,37 @@
+VSOLUTIONS CUSTOMER SERVICE RECORD
+
+Record ID: VS-DEMO-001
+Date Received: 18 November 2026
+
+Customer Name: Demo Customer One
+Email: demo.customer.one@example.com
+Phone Number: +91 90000 00001
+Service Location: Ramanthapuram, Coimbatore
+
+Product/Service: Split AC maintenance
+Complaint Category: Cooling issue after service
+
+Complaint Description:
+The customer reports that the split AC in the office meeting room
+is not cooling properly after the recent maintenance service.
+The customer requests a follow-up inspection.
+
+Action Taken:
+The VSolutions service coordinator has acknowledged the complaint
+and informed the service team.
+
+Resolution Provided:
+No resolution has been provided yet.
+
+Current Status:
+Open. A follow-up visit has not yet been scheduled.
+
+Escalation Required:
+No.
+
+Supporting Document Available:
+Yes. The customer states that a copy of the service invoice is attached.
+
+Additional Notes:
+No technician has been assigned yet.
+No visit date or time has been confirmed.

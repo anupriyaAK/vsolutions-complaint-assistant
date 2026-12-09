@@ -1,14 +1,16 @@
-print("Starting Gemini test...")
+import os
 from dotenv import load_dotenv
 from google import genai
 
 load_dotenv()
+api_key = os.getenv("GEMINI_API_KEY")
 
-client = genai.Client()
-
-response = client.models.generate_content(
-         model="gemini-3.5-flash-lite",
-    contents="Reply with one short sentence: Hello from VSolutions.",
-)
-
-print(response.text)
+if not api_key:
+    print("API key not found. Check your .env file.")
+else:
+    client = genai.Client(api_key=api_key)
+    response = client.models.generate_content(
+        model="gemini-3.5-flash-lite",
+        contents="Reply with one short sentence: say hello to VSolutions.",
+    )
+    print(response.text)

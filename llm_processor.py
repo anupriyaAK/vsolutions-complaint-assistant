@@ -1,0 +1,44 @@
+import os
+from dotenv import load_dotenv
+from google import genai
+from google.genai import types
+from models import ComplaintData
+
+load_dotenv()
+
+MODEL_NAME = "gemini-3.5-flash-lite"
+
+SYSTEM_PROMPT = """You are a customer support analyst at VSolutions.
+Read the document and extract the details into the required fields.
+Rules:
+- Use only information in the document. Never invent details.
+- If a detail is missing, leave it empty (null).
+- is_complaint is false if the document is not a customer complaint.
+- escalation_required is true only if the document shows the case needs a senior team.
+- supporting_document_available is true only if the document mentions an attached or available proof.
+- case_status must be one of: Open, Pending, Under Review, Escalated, Resolved.
+"""
+
+
+def extract_complaint_data(text: str) -> ComplaintData:
+    client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+    response = client.models.generate_content(
+        model=MODEL_NAME,
+        contents=f"Complaint document:\n\n{text}",
+        config=types.GenerateContentConfig(
+            system_instruction=SYSTEM_PROMPT,
+            response_mime_type="application/json",
+            response_schema=ComplaintData,
+            temperature=0,
+        ),
+    )
+    return response.parsed
+
+
+if __name__ == "__main__":
+    sample = (
+        "Hello, I am Test Customer (test@example.com). "
+        "My order VS-DEMO-999 arrived damaged. Please send a replacement."
+    )
+    result = extract_complaint_data(sample)
+    print(result.model_dump_json(indent=2))

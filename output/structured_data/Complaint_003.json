@@ -1,0 +1,12 @@
+{
+  "customer_name": "Demo Customer Three",
+  "email": "demo.customer.three@example.com",
+  "phone_number": "55555 55000",
+  "complaint_category": "Installation delay",
+  "issue_description": "The customer reports that the agreed installation date has passed, but the new split AC has not been installed.",
+  "resolution_provided": null,
+  "is_complaint": true,
+  "escalation_required": false,
+  "supporting_document_available": false,
+  "case_status": "Pending"
+}

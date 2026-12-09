@@ -1,0 +1,12 @@
+{
+  "customer_name": "Demo Customer Five",
+  "email": "demo.customer.five@example.com",
+  "phone_number": "+91 90000 00005",
+  "complaint_category": "Service charge dispute",
+  "issue_description": "The customer says the service charge on the latest invoice is higher than the amount agreed earlier and requests a review of the invoice.",
+  "resolution_provided": null,
+  "is_complaint": true,
+  "escalation_required": false,
+  "supporting_document_available": true,
+  "case_status": "Under Review"
+}

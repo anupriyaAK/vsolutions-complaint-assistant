@@ -1,0 +1,12 @@
+{
+  "customer_name": "Demo Customer Four",
+  "email": "demo.customer.four@example.com",
+  "phone_number": "+91 90000 00004",
+  "complaint_category": "Repeated breakdown",
+  "issue_description": "The customer reports that the split AC has stopped working three times in the last month, even after repair visits.",
+  "resolution_provided": "No permanent resolution has been provided yet.",
+  "is_complaint": true,
+  "escalation_required": true,
+  "supporting_document_available": true,
+  "case_status": "Escalated"
+}

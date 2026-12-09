@@ -1,0 +1,12 @@
+{
+  "customer_name": "Demo Customer Two",
+  "email": "demo.customer.two@example.com",
+  "phone_number": "+91 90000 00002",
+  "complaint_category": "Water leakage",
+  "issue_description": "Water leaking from the indoor AC unit onto the showroom floor.",
+  "resolution_provided": "The blocked drain line was cleared and the leakage was resolved.",
+  "is_complaint": true,
+  "escalation_required": false,
+  "supporting_document_available": false,
+  "case_status": "Resolved"
+}

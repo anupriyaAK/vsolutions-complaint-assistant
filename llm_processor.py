@@ -1,4 +1,5 @@
 import os
+import time
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
@@ -19,19 +20,29 @@ Rules:
 - case_status must be one of: Open, Pending, Under Review, Escalated, Resolved.
 """
 
-
-def extract_complaint_data(text: str) -> ComplaintData:
+def extract_complaint_data(text: str, max_attempts: int = 4) -> ComplaintData:
     client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
-    response = client.models.generate_content(
-        model=MODEL_NAME,
-        contents=f"Complaint document:\n\n{text}",
-        config=types.GenerateContentConfig(
-            system_instruction=SYSTEM_PROMPT,
-            response_mime_type="application/json",
-            response_schema=ComplaintData,
-            temperature=0,
-        ),
-    )
+
+    for attempt in range(1, max_attempts + 1):
+        try:
+            response = client.models.generate_content(
+                model=MODEL_NAME,
+                contents=f"Complaint document:\n\n{text}",
+                config=types.GenerateContentConfig(
+                    system_instruction=SYSTEM_PROMPT,
+                    response_mime_type="application/json",
+                    response_schema=ComplaintData,
+                    temperature=0,
+                ),
+            )
+            return response.parsed
+        except Exception as error:
+            temporary = "503" in str(error) or "429" in str(error)
+            if not temporary or attempt == max_attempts:
+                raise
+            wait_seconds = 5 * attempt
+            print(f"Temporary error. Retrying in {wait_seconds}s (attempt {attempt}/{max_attempts})...")
+            time.sleep(wait_seconds)
     return response.parsed
 
 

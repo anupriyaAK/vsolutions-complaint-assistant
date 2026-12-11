@@ -3,7 +3,7 @@
   "email": "demo.customer.one@example.com",
   "phone_number": "+91 90000 00001",
   "complaint_category": "Cooling issue after service",
-  "issue_description": "The customer reports that the split AC in the office meeting room is not cooling properly after the recent maintenance service and requests a follow-up inspection.",
+  "issue_description": "The split AC in the office meeting room is not cooling properly after the recent maintenance service.",
   "resolution_provided": null,
   "is_complaint": true,
   "escalation_required": false,

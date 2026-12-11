@@ -5,6 +5,7 @@ from google import genai
 from google.genai import types
 from models import ComplaintData
 
+
 load_dotenv()
 
 MODEL_NAME = "gemini-3.5-flash-lite"
@@ -45,7 +46,27 @@ def extract_complaint_data(text: str, max_attempts: int = 4) -> ComplaintData:
             time.sleep(wait_seconds)
     return response.parsed
 
+def generate_text(system_prompt: str, user_content: str, max_attempts: int = 4) -> str:
+    client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
+    for attempt in range(1, max_attempts + 1):
+        try:
+            response = client.models.generate_content(
+                model=MODEL_NAME,
+                contents=user_content,
+                config=types.GenerateContentConfig(
+                    system_instruction=system_prompt,
+                    temperature=0.3,
+                ),
+            )
+            return response.text
+        except Exception as error:
+            temporary = "503" in str(error) or "429" in str(error)
+            if not temporary or attempt == max_attempts:
+                raise
+            wait_seconds = 5 * attempt
+            print(f"Temporary error. Retrying in {wait_seconds}s (attempt {attempt}/{max_attempts})...")
+            time.sleep(wait_seconds)
 if __name__ == "__main__":
     sample = (
         "Hello, I am Test Customer (test@example.com). "

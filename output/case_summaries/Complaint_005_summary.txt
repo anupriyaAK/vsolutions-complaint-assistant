@@ -1,14 +1,14 @@
 Case Overview:
-Demo Customer Five submitted a service charge dispute regarding their latest invoice.
+Demo Customer Five submitted a service charge dispute regarding an invoice amount exceeding the prior agreement.
 
 Key Issue:
-The customer reports that the service charge is higher than the previously agreed amount and requested a review.
+The service charge on the latest invoice is higher than the amount agreed earlier.
 
 Action Taken:
-Supporting documents were made available, and the case was initiated for review.
+Supporting documents were provided by the customer, and the case was registered for review.
 
 Current Status:
-The case is currently under review with no resolution provided yet.
+The case status is currently Under Review.
 
 Recommended Next Action:
-VSolutions management should instruct the billing team to verify the disputed charges against the original agreement.
+Finance should verify the supporting documents against the original agreement to resolve the charge discrepancy.

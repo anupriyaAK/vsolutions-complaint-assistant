@@ -128,3 +128,276 @@
 2026-12-11 17:14:57,176 | ERROR | Failed to process Complaint_Bad.txt: The complaint file is empty.
 2026-12-11 17:14:57,177 | INFO | Final report saved: final_report.csv
 2026-12-11 17:14:57,193 | INFO | Batch complete. Total: 6, Successful: 5, Failed: 1
+2026-12-11 18:12:43,557 | INFO | Batch processing started
+2026-12-11 18:12:43,558 | INFO | Found 5 complaint file(s)
+2026-12-11 18:12:43,559 | INFO | Processing started: complaint_001.txt
+2026-12-11 18:12:43,559 | INFO | File read successfully: complaint_001.txt
+2026-12-11 18:12:43,851 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:12:45,383 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:12:45,404 | INFO | Structured data extracted: complaint_001.txt
+2026-12-11 18:12:45,431 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:12:49,558 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:12:49,564 | INFO | Customer email saved: complaint_001_email.txt
+2026-12-11 18:12:49,582 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:12:50,432 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:12:50,440 | INFO | Case summary saved: complaint_001_summary.txt
+2026-12-11 18:12:50,440 | INFO | Processing completed: complaint_001.txt
+2026-12-11 18:12:50,441 | INFO | Processing started: Complaint_002.txt
+2026-12-11 18:12:50,441 | INFO | File read successfully: Complaint_002.txt
+2026-12-11 18:12:50,470 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:12:51,539 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:12:51,543 | INFO | Structured data extracted: Complaint_002.txt
+2026-12-11 18:12:51,556 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:12:55,323 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:12:55,329 | INFO | Customer email saved: Complaint_002_email.txt
+2026-12-11 18:12:55,359 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:12:58,908 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:12:58,914 | INFO | Case summary saved: Complaint_002_summary.txt
+2026-12-11 18:12:58,914 | INFO | Processing completed: Complaint_002.txt
+2026-12-11 18:12:58,916 | INFO | Processing started: Complaint_003.pdf
+2026-12-11 18:12:58,990 | INFO | File read successfully: Complaint_003.pdf
+2026-12-11 18:12:59,009 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:13:04,065 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:13:04,070 | INFO | Structured data extracted: Complaint_003.pdf
+2026-12-11 18:13:04,080 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:13:08,567 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:13:08,573 | INFO | Customer email saved: Complaint_003_email.txt
+2026-12-11 18:13:08,592 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:13:09,674 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:13:09,680 | INFO | Case summary saved: Complaint_003_summary.txt
+2026-12-11 18:13:09,680 | INFO | Processing completed: Complaint_003.pdf
+2026-12-11 18:13:09,682 | INFO | Processing started: complaint_004.txt
+2026-12-11 18:13:09,693 | INFO | File read successfully: complaint_004.txt
+2026-12-11 18:13:09,717 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:13:15,040 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:13:15,045 | INFO | Structured data extracted: complaint_004.txt
+2026-12-11 18:13:15,067 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:13:21,190 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:13:21,195 | INFO | Customer email saved: complaint_004_email.txt
+2026-12-11 18:13:21,213 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:13:22,128 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:13:22,134 | INFO | Case summary saved: complaint_004_summary.txt
+2026-12-11 18:13:22,134 | INFO | Processing completed: complaint_004.txt
+2026-12-11 18:13:22,137 | INFO | Processing started: Complaint_005.pdf
+2026-12-11 18:13:22,196 | INFO | File read successfully: Complaint_005.pdf
+2026-12-11 18:13:22,209 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:13:28,628 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:13:28,631 | INFO | Structured data extracted: Complaint_005.pdf
+2026-12-11 18:13:28,664 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:13:33,257 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:13:33,263 | INFO | Customer email saved: Complaint_005_email.txt
+2026-12-11 18:13:33,297 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:13:34,643 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:13:34,649 | INFO | Case summary saved: Complaint_005_summary.txt
+2026-12-11 18:13:34,649 | INFO | Processing completed: Complaint_005.pdf
+2026-12-11 18:13:34,651 | INFO | Final report saved: final_report.csv
+2026-12-11 18:13:34,652 | INFO | Batch complete. Total: 5, Successful: 5, Failed: 0
+2026-12-11 18:15:51,224 | INFO | Batch processing started
+2026-12-11 18:15:51,226 | INFO | Found 6 complaint file(s)
+2026-12-11 18:15:51,227 | INFO | Processing started: bad_test.txt
+2026-12-11 18:15:51,228 | ERROR | Failed to process bad_test.txt: The complaint file is empty.
+2026-12-11 18:15:51,228 | INFO | Processing started: complaint_001.txt
+2026-12-11 18:15:51,229 | INFO | File read successfully: complaint_001.txt
+2026-12-11 18:15:51,458 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:15:53,007 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:15:53,024 | INFO | Structured data extracted: complaint_001.txt
+2026-12-11 18:15:53,048 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:15:57,690 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:15:57,698 | INFO | Customer email saved: complaint_001_email.txt
+2026-12-11 18:15:57,717 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:15:59,525 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:15:59,532 | INFO | Case summary saved: complaint_001_summary.txt
+2026-12-11 18:15:59,532 | INFO | Processing completed: complaint_001.txt
+2026-12-11 18:15:59,533 | INFO | Processing started: Complaint_002.txt
+2026-12-11 18:15:59,534 | INFO | File read successfully: Complaint_002.txt
+2026-12-11 18:15:59,556 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:03,463 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 18:16:08,465 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:12,467 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 18:16:22,470 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:28,137 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:16:28,140 | INFO | Structured data extracted: Complaint_002.txt
+2026-12-11 18:16:28,172 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:33,827 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:16:33,835 | INFO | Customer email saved: Complaint_002_email.txt
+2026-12-11 18:16:33,855 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:35,379 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:16:35,386 | INFO | Case summary saved: Complaint_002_summary.txt
+2026-12-11 18:16:35,386 | INFO | Processing completed: Complaint_002.txt
+2026-12-11 18:16:35,387 | INFO | Processing started: Complaint_003.pdf
+2026-12-11 18:16:35,453 | INFO | File read successfully: Complaint_003.pdf
+2026-12-11 18:16:35,472 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:39,504 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:16:39,508 | INFO | Structured data extracted: Complaint_003.pdf
+2026-12-11 18:16:39,530 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:40,728 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:16:40,735 | INFO | Customer email saved: Complaint_003_email.txt
+2026-12-11 18:16:40,751 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:47,406 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:16:47,412 | INFO | Case summary saved: Complaint_003_summary.txt
+2026-12-11 18:16:47,413 | INFO | Processing completed: Complaint_003.pdf
+2026-12-11 18:16:47,414 | INFO | Processing started: complaint_004.txt
+2026-12-11 18:16:47,415 | INFO | File read successfully: complaint_004.txt
+2026-12-11 18:16:47,449 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:48,346 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 18:16:53,352 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:58,830 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:16:58,833 | INFO | Structured data extracted: complaint_004.txt
+2026-12-11 18:16:58,860 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:16:59,912 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:16:59,918 | INFO | Customer email saved: complaint_004_email.txt
+2026-12-11 18:16:59,939 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:17:04,603 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:17:04,609 | INFO | Case summary saved: complaint_004_summary.txt
+2026-12-11 18:17:04,610 | INFO | Processing completed: complaint_004.txt
+2026-12-11 18:17:04,610 | INFO | Processing started: Complaint_005.pdf
+2026-12-11 18:17:04,654 | INFO | File read successfully: Complaint_005.pdf
+2026-12-11 18:17:04,672 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:17:06,425 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:17:06,429 | INFO | Structured data extracted: Complaint_005.pdf
+2026-12-11 18:17:06,459 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:17:12,220 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:17:12,225 | INFO | Customer email saved: Complaint_005_email.txt
+2026-12-11 18:17:12,249 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-11 18:17:17,956 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 18:17:17,962 | INFO | Case summary saved: Complaint_005_summary.txt
+2026-12-11 18:17:17,962 | INFO | Processing completed: Complaint_005.pdf
+2026-12-11 18:17:17,964 | INFO | Final report saved: final_report.csv
+2026-12-11 18:17:17,964 | INFO | Batch complete. Total: 6, Successful: 5, Failed: 1
+2026-12-13 17:22:50,011 | INFO | Batch processing started
+2026-12-13 17:22:50,016 | INFO | Found 6 complaint file(s)
+2026-12-13 17:22:50,016 | INFO | Processing started: bad_test.txt
+2026-12-13 17:22:50,017 | ERROR | Failed to process bad_test.txt: The complaint file is empty.
+2026-12-13 17:22:50,018 | INFO | Processing started: complaint_001.txt
+2026-12-13 17:22:50,019 | INFO | File read successfully: complaint_001.txt
+2026-12-13 17:22:50,333 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:51,248 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:51,281 | INFO | Structured data extracted: complaint_001.txt
+2026-12-13 17:22:51,304 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:51,952 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:51,957 | INFO | Customer email saved: complaint_001_email.txt
+2026-12-13 17:22:51,984 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:52,652 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:52,658 | INFO | Case summary saved: complaint_001_summary.txt
+2026-12-13 17:22:52,658 | INFO | Processing completed: complaint_001.txt
+2026-12-13 17:22:52,659 | INFO | Processing started: Complaint_002.txt
+2026-12-13 17:22:52,661 | INFO | File read successfully: Complaint_002.txt
+2026-12-13 17:22:52,688 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:54,169 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:54,173 | INFO | Structured data extracted: Complaint_002.txt
+2026-12-13 17:22:54,184 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:54,967 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:54,974 | INFO | Customer email saved: Complaint_002_email.txt
+2026-12-13 17:22:54,999 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:55,753 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:55,759 | INFO | Case summary saved: Complaint_002_summary.txt
+2026-12-13 17:22:55,760 | INFO | Processing completed: Complaint_002.txt
+2026-12-13 17:22:55,760 | INFO | Processing started: Complaint_003.pdf
+2026-12-13 17:22:55,858 | INFO | File read successfully: Complaint_003.pdf
+2026-12-13 17:22:55,876 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:56,773 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:56,777 | INFO | Structured data extracted: Complaint_003.pdf
+2026-12-13 17:22:56,801 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:57,441 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:57,448 | INFO | Customer email saved: Complaint_003_email.txt
+2026-12-13 17:22:57,480 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:58,165 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:58,170 | INFO | Case summary saved: Complaint_003_summary.txt
+2026-12-13 17:22:58,170 | INFO | Processing completed: Complaint_003.pdf
+2026-12-13 17:22:58,171 | INFO | Processing started: complaint_004.txt
+2026-12-13 17:22:58,174 | INFO | File read successfully: complaint_004.txt
+2026-12-13 17:22:58,207 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:59,127 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:59,132 | INFO | Structured data extracted: complaint_004.txt
+2026-12-13 17:22:59,159 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:22:59,848 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:22:59,853 | INFO | Customer email saved: complaint_004_email.txt
+2026-12-13 17:22:59,880 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:23:00,698 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:23:00,705 | INFO | Case summary saved: complaint_004_summary.txt
+2026-12-13 17:23:00,705 | INFO | Processing completed: complaint_004.txt
+2026-12-13 17:23:00,706 | INFO | Processing started: Complaint_005.pdf
+2026-12-13 17:23:00,763 | INFO | File read successfully: Complaint_005.pdf
+2026-12-13 17:23:00,774 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:23:01,550 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:23:01,555 | INFO | Structured data extracted: Complaint_005.pdf
+2026-12-13 17:23:01,581 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:23:02,257 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:23:02,263 | INFO | Customer email saved: Complaint_005_email.txt
+2026-12-13 17:23:02,281 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:23:02,494 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-13 17:23:07,497 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:23:07,722 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-13 17:23:17,729 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:23:17,997 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-13 17:23:32,999 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:23:33,221 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-13 17:23:33,223 | ERROR | Failed to process Complaint_005.pdf: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 28.618395808s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '28s'}]}}
+2026-12-13 17:23:33,225 | INFO | Final report saved: final_report.csv
+2026-12-13 17:23:33,226 | INFO | Batch complete. Total: 6, Successful: 4, Failed: 2
+2026-12-13 17:31:34,113 | INFO | Batch processing started
+2026-12-13 17:31:34,114 | INFO | Found 6 complaint file(s)
+2026-12-13 17:31:34,114 | INFO | Processing started: bad_test.txt
+2026-12-13 17:31:34,115 | ERROR | Failed to process bad_test.txt: The complaint file is empty.
+2026-12-13 17:31:49,117 | INFO | Processing started: complaint_001.txt
+2026-12-13 17:31:49,118 | INFO | File read successfully: complaint_001.txt
+2026-12-13 17:31:49,412 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:31:50,574 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:31:50,592 | INFO | Structured data extracted: complaint_001.txt
+2026-12-13 17:31:50,615 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:31:51,301 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:31:51,306 | INFO | Customer email saved: complaint_001_email.txt
+2026-12-13 17:31:51,315 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:31:52,084 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:31:52,095 | INFO | Case summary saved: complaint_001_summary.txt
+2026-12-13 17:31:52,095 | INFO | Processing completed: complaint_001.txt
+2026-12-13 17:32:07,096 | INFO | Processing started: Complaint_002.txt
+2026-12-13 17:32:07,097 | INFO | File read successfully: Complaint_002.txt
+2026-12-13 17:32:07,118 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:32:08,125 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:32:08,128 | INFO | Structured data extracted: Complaint_002.txt
+2026-12-13 17:32:08,149 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:32:08,977 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:32:08,983 | INFO | Customer email saved: Complaint_002_email.txt
+2026-12-13 17:32:09,006 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:32:09,623 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:32:09,629 | INFO | Case summary saved: Complaint_002_summary.txt
+2026-12-13 17:32:09,629 | INFO | Processing completed: Complaint_002.txt
+2026-12-13 17:32:24,632 | INFO | Processing started: Complaint_003.pdf
+2026-12-13 17:32:24,699 | INFO | File read successfully: Complaint_003.pdf
+2026-12-13 17:32:24,711 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:32:25,518 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:32:25,523 | INFO | Structured data extracted: Complaint_003.pdf
+2026-12-13 17:32:25,546 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:32:26,710 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:32:26,719 | INFO | Customer email saved: Complaint_003_email.txt
+2026-12-13 17:32:26,743 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:32:27,502 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:32:27,508 | INFO | Case summary saved: Complaint_003_summary.txt
+2026-12-13 17:32:27,509 | INFO | Processing completed: Complaint_003.pdf
+2026-12-13 17:32:42,512 | INFO | Processing started: complaint_004.txt
+2026-12-13 17:32:42,513 | INFO | File read successfully: complaint_004.txt
+2026-12-13 17:32:42,564 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:32:43,730 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:32:43,737 | INFO | Structured data extracted: complaint_004.txt
+2026-12-13 17:32:43,774 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:32:44,466 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:32:44,475 | INFO | Customer email saved: complaint_004_email.txt
+2026-12-13 17:32:44,495 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:32:45,334 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:32:45,341 | INFO | Case summary saved: complaint_004_summary.txt
+2026-12-13 17:32:45,342 | INFO | Processing completed: complaint_004.txt
+2026-12-13 17:33:00,345 | INFO | Processing started: Complaint_005.pdf
+2026-12-13 17:33:00,417 | INFO | File read successfully: Complaint_005.pdf
+2026-12-13 17:33:00,433 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:33:01,354 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:33:01,360 | INFO | Structured data extracted: Complaint_005.pdf
+2026-12-13 17:33:01,383 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:33:01,987 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:33:01,993 | INFO | Customer email saved: Complaint_005_email.txt
+2026-12-13 17:33:02,022 | INFO | AFC is enabled with max remote calls: 10.
+2026-12-13 17:33:02,849 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 17:33:02,855 | INFO | Case summary saved: Complaint_005_summary.txt
+2026-12-13 17:33:02,855 | INFO | Processing completed: Complaint_005.pdf
+2026-12-13 17:33:17,860 | INFO | Final report saved: final_report.csv
+2026-12-13 17:33:17,862 | INFO | Batch complete. Total: 6, Successful: 5, Failed: 1

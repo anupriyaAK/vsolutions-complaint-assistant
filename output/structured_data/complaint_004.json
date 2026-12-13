@@ -4,7 +4,7 @@
   "phone_number": "+91 90000 00004",
   "complaint_category": "Repeated breakdown",
   "issue_description": "The customer reports that the split AC has stopped working three times in the last month, even after repair visits.",
-  "resolution_provided": "No permanent resolution has been provided yet.",
+  "resolution_provided": null,
   "is_complaint": true,
   "escalation_required": true,
   "supporting_document_available": true,

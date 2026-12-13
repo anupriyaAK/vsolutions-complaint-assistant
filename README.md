@@ -36,3 +36,12 @@ This project reads customer complaint files (TXT and PDF), uses the Gemini API t
 - All sample complaints are fictional (IDs VS-DEMO-001 to VS-DEMO-005).
 - Do not use real customer data with the free Gemini tier.
 - The `.env` file holds your API key and is excluded from Git. Never commit it.
+
+## Sample Inputs and Outputs
+- Sample inputs: `data/` (5 fictional complaints, 3 TXT and 2 PDF files)
+- Sample outputs: `output/structured_data/`, `output/customer_emails/`, `output/case_summaries/` and `output/final_report.csv`
+- Demonstration run: `demo_run_output.txt` (includes an empty-file test that failed without stopping the batch)
+- Log file: `logs/app.log`
+
+## Rate Limit Note
+The free Gemini tier limits requests per minute, so `main.py` waits 15 seconds between files.

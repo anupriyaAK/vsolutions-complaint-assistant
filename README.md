@@ -1,47 +1,55 @@
 # VSolutions Customer Complaint Processing Assistant
 
-## Overview
-This project reads customer complaint files (TXT and PDF), uses the Gemini API to extract structured data, and generates a customer email draft and an internal case summary for each complaint. Emails are generated only and are never sent. A consolidated CSV report is also produced.
+An AI-powered batch workflow that turns customer complaint documents into
+structured data, customer response emails and internal case summaries.
 
-## Setup
-1. Create a virtual environment: `python -m venv .venv`
-2. Activate it (Windows PowerShell): `.\.venv\Scripts\Activate.ps1`
-3. Install the dependencies: `pip install -r requirements.txt`
-4. Copy `.env.example` to `.env` and add your own key: `GEMINI_API_KEY=your_key_here`
-5. Put the complaint files (TXT or PDF) in the data folder.
-6. Run the project: `python main.py`
+## Problem Statement
+VSolutions receives customer complaints as text and PDF documents. Reading each
+one and writing replies and internal notes by hand is slow and inconsistent.
+This project automates that work.
+
+## Solution Overview
+The application reads every complaint file in the `data/` folder and uses the
+Google Gemini API to process each one. For each complaint it produces:
+- Structured data (validated JSON)
+- A customer response email (generated and saved, never sent)
+- An internal case summary
+
+It also writes one consolidated CSV report for the whole batch.
+
+## Architecture
+```mermaid
+flowchart TD
+    A[data/ folder: .txt, .pdf] --> B[readers.py: text extraction]
+    B --> C[llm_processor.py: structured extraction<br/>Gemini + Pydantic]
+    C --> D[email_generator.py: customer email]
+    C --> E[summary_generator.py: case summary]
+    D --> F[report_writer.py]
+    E --> F
+    C --> F
+    F --> G[output/structured_data]
+    F --> H[output/customer_emails]
+    F --> I[output/case_summaries]
+    F --> J[output/final_report.csv]
+```
+A text version is also available in [architecture.md](architecture.md).
+
+Workflow per file: read file, extract structured data, generate customer email,
+generate internal summary, save outputs. Files are processed one after another;
+a failure in one file is logged and the batch continues.
+
+## Technology Stack
+- Python 3.x
+- Google Gemini API
+- Pydantic (structured output validation)
+- pypdf (PDF reading)
+- python-dotenv (environment variables)
+- Python `logging`
+- Git and GitHub
+
+## Extracted Fields (Pydantic schema)
+Customer name, email, phone number, complaint category, issue description,
+resolution provided, complaint (Yes/No), escalation required (Yes/No),
+supporting document available (Yes/No), overall case status.
 
 ## Project Structure
-- `main.py`: runs the full batch workflow
-- `readers.py`: reads TXT and PDF files
-- `models.py`: Pydantic model for the structured complaint data
-- `llm_processor.py`: calls Gemini and extracts structured data
-- `email_generator.py`: generates the customer email draft
-- `summary_generator.py`: generates the internal case summary
-- `report_writer.py`: writes the consolidated CSV report
-- `data/`: input complaint files
-- `output/`: contains `structured_data/` (extracted data as JSON files), `customer_emails/`, `case_summaries/` and `final_report.csv`
-- `logs/`: contains `app.log`
-
-## Workflow
-1. `main.py` finds all TXT and PDF files in the `data` folder.
-2. `readers.py` reads the text from each file.
-3. `llm_processor.py` sends the text to Gemini and returns structured data, validated with the Pydantic model in `models.py`.
-4. `email_generator.py` creates a customer email draft (never sent).
-5. `summary_generator.py` creates an internal case summary.
-6. `report_writer.py` writes all results to `final_report.csv`.
-7. Errors are caught per file, so one bad file does not stop the batch. Events are logged to `logs/app.log`.
-
-## Notes
-- All sample complaints are fictional (IDs VS-DEMO-001 to VS-DEMO-005).
-- Do not use real customer data with the free Gemini tier.
-- The `.env` file holds your API key and is excluded from Git. Never commit it.
-
-## Sample Inputs and Outputs
-- Sample inputs: `data/` (5 fictional complaints, 3 TXT and 2 PDF files)
-- Sample outputs: `output/structured_data/`, `output/customer_emails/`, `output/case_summaries/` and `output/final_report.csv`
-- Demonstration run: `demo_run_output.txt` (includes an empty-file test that failed without stopping the batch)
-- Log file: `logs/app.log`
-
-## Rate Limit Note
-The free Gemini tier limits requests per minute, so `main.py` waits 15 seconds between files.

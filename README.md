@@ -18,38 +18,54 @@ Google Gemini API to process each one. For each complaint it produces:
 It also writes one consolidated CSV report for the whole batch.
 
 ## Architecture
-```mermaid
-flowchart TD
-    A[data/ folder: .txt, .pdf] --> B[readers.py: text extraction]
-    B --> C[llm_processor.py: structured extraction<br/>Gemini + Pydantic]
-    C --> D[email_generator.py: customer email]
-    C --> E[summary_generator.py: case summary]
-    D --> F[report_writer.py]
-    E --> F
-    C --> F
-    F --> G[output/structured_data]
-    F --> H[output/customer_emails]
-    F --> I[output/case_summaries]
-    F --> J[output/final_report.csv]
-```
-A text version is also available in [architecture.md](architecture.md).
 
-Workflow per file: read file, extract structured data, generate customer email,
-generate internal summary, save outputs. Files are processed one after another;
-a failure in one file is logged and the batch continues.
+![Architecture Diagram](docs/architecture.png)
 
-## Technology Stack
-- Python 3.x
-- Google Gemini API
-- Pydantic (structured output validation)
-- pypdf (PDF reading)
-- python-dotenv (environment variables)
-- Python `logging`
-- Git and GitHub
+1. `main.py` scans the `data/` folder and processes each TXT and PDF file in a loop.
+2. `readers.py` extracts the text from the file.
+3. `llm_processor.py` sends the text to Gemini and validates the response with a Pydantic model, producing the structured data (JSON).
+4. The extracted data is used by `email_generator.py` to create the customer response email, and by `summary_generator.py` to create the internal case summary.
+5. `report_writer.py` saves the outputs and builds the consolidated `final_report.csv`.
+6. Events and errors are written to `logs/app.log`. If one file fails, the error is logged and the batch continues with the next file.
 
-## Extracted Fields (Pydantic schema)
-Customer name, email, phone number, complaint category, issue description,
-resolution provided, complaint (Yes/No), escalation required (Yes/No),
-supporting document available (Yes/No), overall case status.
+The Mermaid source is also available in [architecture.md](architecture.md).
 
-## Project Structure
+## Approach
+- **Workflow:** each complaint file is processed in separate steps for extraction, email and summary. The application does not use one large LLM call.
+- **Prompt engineering:** each AI task has its own prompt, and the email prompt tells the model not to invent information.
+- **Structured output:** the Gemini response is validated with a Pydantic model, and the raw response is not saved.
+- **Error handling:** each file is handled separately, so one failed file does not stop the batch.
+- **Rate limits:** files are processed one after another, with a 15-second wait between files to respect the free Gemini rate limit.
+- **Emails:** generated emails are saved to files and are never sent.
+- **Logging:** key events and errors are written to `logs/app.log`.
+
+## Source Code
+| File | Purpose |
+|---|---|
+| `main.py` | Runs the batch workflow |
+| `readers.py` | Reads TXT and PDF files |
+| `models.py` | Pydantic models |
+| `llm_processor.py` | Gemini structured extraction |
+| `email_generator.py` | Customer email generation |
+| `summary_generator.py` | Internal case summary generation |
+| `report_writer.py` | Saves JSON, emails, summaries and the CSV report |
+
+
+## Setup
+1. Clone the repository:
+   - `git clone https://github.com/anupriyaAK/vsolutions-complaint-assistant.git`
+   - `cd vsolutions-complaint-assistant`
+2. Create and activate a virtual environment (Windows PowerShell):
+   - `python -m venv .venv`
+   - `.venv\Scripts\Activate.ps1`
+3. Install dependencies:
+   - `pip install -r requirements.txt`
+4. Copy `.env.example` to `.env` and add your own Gemini API key:
+   - `GEMINI_API_KEY=your_api_key_here`
+
+## How to Run
+Put the complaint files (`.txt` or `.pdf`) in the `data/` folder, then run:
+
+`python main.py`
+
+Results are saved in the `output/` folder, and events are logged to `logs/app.log`. 
